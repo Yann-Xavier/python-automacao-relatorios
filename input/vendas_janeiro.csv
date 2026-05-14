@@ -1,0 +1,7 @@
+data,vendedor,produto,categoria,valor,quantidade
+2024-01-02,Ana,Plano Starter,Assinaturas,99.90,3
+2024-01-03,Bruno,Consultoria,Servicos,450.00,1
+2024-01-04,Ana,Plano Pro,Assinaturas,249.90,2
+2024-01-05,Camila,Treinamento,Servicos,700.00,1
+2024-01-06,Bruno,Plano Starter,Assinaturas,99.90,4
+
